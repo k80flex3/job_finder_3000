@@ -113,18 +113,18 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271811007?gh_jid=5271811007"
     },
     {
-      "id": "greenhouse:andurilindustries:5272501007",
-      "company": "Anduril",
-      "title": "2027 Early Career Electrical Engineer",
-      "location": "Dublin, Dublin, Ireland",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5272501007?gh_jid=5272501007"
-    },
-    {
       "id": "greenhouse:andurilindustries:5136925007",
       "company": "Anduril",
       "title": "2027 Early Career Electrical Engineer",
       "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136925007?gh_jid=5136925007"
+    },
+    {
+      "id": "greenhouse:andurilindustries:5272501007",
+      "company": "Anduril",
+      "title": "2027 Early Career Electrical Engineer",
+      "location": "Dublin, Dublin, Ireland",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5272501007?gh_jid=5272501007"
     },
     {
       "id": "greenhouse:andurilindustries:5246141007",
@@ -162,18 +162,18 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136970007?gh_jid=5136970007"
     },
     {
-      "id": "greenhouse:andurilindustries:5258587007",
-      "company": "Anduril",
-      "title": "2027 Early Career Mechanical Engineer",
-      "location": "Dublin, Dublin, Ireland",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5258587007?gh_jid=5258587007"
-    },
-    {
       "id": "greenhouse:andurilindustries:5136984007",
       "company": "Anduril",
       "title": "2027 Early Career Mechanical Engineer",
       "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136984007?gh_jid=5136984007"
+    },
+    {
+      "id": "greenhouse:andurilindustries:5258587007",
+      "company": "Anduril",
+      "title": "2027 Early Career Mechanical Engineer",
+      "location": "Dublin, Dublin, Ireland",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5258587007?gh_jid=5258587007"
     },
     {
       "id": "greenhouse:andurilindustries:5262324007",
@@ -188,13 +188,6 @@
       "title": "2027 Early Career Software Development in Test",
       "location": "Dublin, Dublin, Ireland",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270953007?gh_jid=5270953007"
-    },
-    {
-      "id": "greenhouse:andurilindustries:5272481007",
-      "company": "Anduril",
-      "title": "2027 Early Career Software Engineer",
-      "location": "Dublin, Dublin, Ireland",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5272481007?gh_jid=5272481007"
     },
     {
       "id": "greenhouse:andurilindustries:5162263007",
@@ -414,6 +407,13 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007"
     },
     {
+      "id": "greenhouse:andurilindustries:5286702007",
+      "company": "Anduril",
+      "title": "2027 Program Manager Intern",
+      "location": "Honolulu, Hawaii, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007"
+    },
+    {
       "id": "greenhouse:andurilindustries:5257674007",
       "company": "Anduril",
       "title": "2027 Quality & Test Engineer Intern",
@@ -438,7 +438,7 @@
       "id": "greenhouse:andurilindustries:5255827007",
       "company": "Anduril",
       "title": "2027 Supply Chain Intern",
-      "location": "Ashville, Ohio, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States; Waltham, Massachusetts, United States",
+      "location": "Ashville, Ohio, United States; Atlanta, Georgia, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States; Waltham, Massachusetts, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5255827007?gh_jid=5255827007"
     },
     {
@@ -848,18 +848,18 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8210138"
     },
     {
-      "id": "greenhouse:waymo:8304574",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-      "location": "San Francisco, CA, USA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574"
-    },
-    {
       "id": "greenhouse:waymo:8243556",
       "company": "Waymo",
       "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
       "location": "Mountain View, CA, USA",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556"
+    },
+    {
+      "id": "greenhouse:waymo:8304574",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+      "location": "San Francisco, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574"
     },
     {
       "id": "greenhouse:waymo:8223735",
@@ -874,13 +874,6 @@
       "title": "2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction",
       "location": "Mountain View, CA, USA",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8279620"
-    },
-    {
-      "id": "greenhouse:waymo:8227411",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Perception, Machine Learning",
-      "location": "Mountain View, CA, USA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8227411"
     },
     {
       "id": "greenhouse:waymo:8257801",
@@ -1014,13 +1007,6 @@
       "title": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training",
       "location": "Mountain View, California, United States",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8283558"
-    },
-    {
-      "id": "greenhouse:waymo:8258070",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, PhD, Research, AV Planning",
-      "location": "Mountain View, CA, USA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8258070"
     },
     {
       "id": "greenhouse:waymo:8289816",
@@ -1240,6 +1226,13 @@
       "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007"
     },
     {
+      "id": "greenhouse:lucidmotors:5290760007",
+      "company": "Lucid Motors",
+      "title": "Intern, IT Applications Engineering, Summer 2027",
+      "location": "Newark, CA",
+      "url": "https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007"
+    },
+    {
       "id": "greenhouse:lucidmotors:5290780007",
       "company": "Lucid Motors",
       "title": "Intern, IT Help Desk Level 3, Summer 2027",
@@ -1310,18 +1303,18 @@
       "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007"
     },
     {
-      "id": "greenhouse:lucidmotors:5321869007",
-      "company": "Lucid Motors",
-      "title": "Intern, Supply Chain - Summer 2027 ",
-      "location": "Phoenix, AZ",
-      "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007"
-    },
-    {
       "id": "greenhouse:lucidmotors:5320727007",
       "company": "Lucid Motors",
       "title": "Intern, Supply Chain - Summer 2027 ",
       "location": "Southfield, MI",
       "url": "https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007"
+    },
+    {
+      "id": "greenhouse:lucidmotors:5321869007",
+      "company": "Lucid Motors",
+      "title": "Intern, Supply Chain - Summer 2027 ",
+      "location": "Phoenix, AZ",
+      "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007"
     },
     {
       "id": "greenhouse:lucidmotors:5290899007",
@@ -1499,13 +1492,6 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7993738003"
     },
     {
-      "id": "greenhouse:rocketlab:7990043003",
-      "company": "Rocket Lab",
-      "title": "Electrical Engineering Intern Summer 2027",
-      "location": "Toronto, CAN",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990043003"
-    },
-    {
       "id": "greenhouse:rocketlab:7990683003",
       "company": "Rocket Lab",
       "title": "Electrical Engineering Intern Summer 2027",
@@ -1518,6 +1504,13 @@
       "title": "Electrical Engineering Intern Summer 2027",
       "location": "Pasadena, CA",
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003"
+    },
+    {
+      "id": "greenhouse:rocketlab:7990043003",
+      "company": "Rocket Lab",
+      "title": "Electrical Engineering Intern Summer 2027",
+      "location": "Toronto, CAN",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990043003"
     },
     {
       "id": "greenhouse:rocketlab:8013534003",
@@ -1576,13 +1569,6 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989063003"
     },
     {
-      "id": "greenhouse:rocketlab:7984943003",
-      "company": "Rocket Lab",
-      "title": "Manufacturing Engineering Intern Spring 2027",
-      "location": "Long Beach, CA",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003"
-    },
-    {
       "id": "greenhouse:rocketlab:7987020003",
       "company": "Rocket Lab",
       "title": "Manufacturing Engineering Intern Spring 2027",
@@ -1590,11 +1576,11 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003"
     },
     {
-      "id": "greenhouse:rocketlab:7996623003",
+      "id": "greenhouse:rocketlab:7984943003",
       "company": "Rocket Lab",
-      "title": "Manufacturing Engineering Intern Summer 2027",
-      "location": "Wallops Island, VA",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003"
+      "title": "Manufacturing Engineering Intern Spring 2027",
+      "location": "Long Beach, CA",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003"
     },
     {
       "id": "greenhouse:rocketlab:7988835003",
@@ -1604,18 +1590,18 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003"
     },
     {
+      "id": "greenhouse:rocketlab:7996623003",
+      "company": "Rocket Lab",
+      "title": "Manufacturing Engineering Intern Summer 2027",
+      "location": "Wallops Island, VA",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003"
+    },
+    {
       "id": "greenhouse:rocketlab:7984564003",
       "company": "Rocket Lab",
       "title": "Manufacturing Engineering Intern Summer 2027",
       "location": "Long Beach, CA",
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003"
-    },
-    {
-      "id": "greenhouse:rocketlab:7991448003",
-      "company": "Rocket Lab",
-      "title": "Mechanical Engineering Intern Summer 2027",
-      "location": "Long Beach, CA",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7991448003"
     },
     {
       "id": "greenhouse:rocketlab:7989904003",
@@ -1646,13 +1632,6 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042031003"
     },
     {
-      "id": "greenhouse:rocketlab:8205829003",
-      "company": "Rocket Lab",
-      "title": "Quality Engineering Intern Spring 2027",
-      "location": "Toronto, CAN",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8205829003"
-    },
-    {
       "id": "greenhouse:rocketlab:7996576003",
       "company": "Rocket Lab",
       "title": "R&D Engineering Intern Summer 2027",
@@ -1681,18 +1660,18 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986874003"
     },
     {
-      "id": "greenhouse:rocketlab:7990378003",
-      "company": "Rocket Lab",
-      "title": "Supply Chain Intern Spring 2027",
-      "location": "Tucson, AZ",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003"
-    },
-    {
       "id": "greenhouse:rocketlab:7990069003",
       "company": "Rocket Lab",
       "title": "Supply Chain Intern Spring 2027",
       "location": "Middle River, MD",
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003"
+    },
+    {
+      "id": "greenhouse:rocketlab:7990378003",
+      "company": "Rocket Lab",
+      "title": "Supply Chain Intern Spring 2027",
+      "location": "Tucson, AZ",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003"
     },
     {
       "id": "greenhouse:rocketlab:7984568003",
