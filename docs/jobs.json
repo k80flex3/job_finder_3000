@@ -400,18 +400,18 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261735007?gh_jid=5261735007"
     },
     {
-      "id": "greenhouse:andurilindustries:5271285007",
-      "company": "Anduril",
-      "title": "2027 Product Sourcing Engineer Intern",
-      "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007"
-    },
-    {
       "id": "greenhouse:andurilindustries:5296461007",
       "company": "Anduril",
       "title": "2027 Product Sourcing Engineer Intern",
       "location": "Bellevue, Washington, United States; Costa Mesa, California, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007"
+    },
+    {
+      "id": "greenhouse:andurilindustries:5271285007",
+      "company": "Anduril",
+      "title": "2027 Product Sourcing Engineer Intern",
+      "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007"
     },
     {
       "id": "greenhouse:andurilindustries:5286702007",
@@ -792,18 +792,18 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8210138"
     },
     {
-      "id": "greenhouse:waymo:8304574",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-      "location": "San Francisco, CA, USA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574"
-    },
-    {
       "id": "greenhouse:waymo:8243556",
       "company": "Waymo",
       "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
       "location": "Mountain View, CA, USA",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556"
+    },
+    {
+      "id": "greenhouse:waymo:8304574",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+      "location": "San Francisco, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574"
     },
     {
       "id": "greenhouse:waymo:8279620",
@@ -1275,11 +1275,11 @@
       "url": "https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007"
     },
     {
-      "id": "greenhouse:lucidmotors:5321776007",
+      "id": "greenhouse:lucidmotors:5321869007",
       "company": "Lucid Motors",
       "title": "Intern, Supply Chain - Summer 2027 ",
-      "location": "Newark, CA",
-      "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007"
+      "location": "Phoenix, AZ",
+      "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007"
     },
     {
       "id": "greenhouse:lucidmotors:5320727007",
@@ -1289,11 +1289,11 @@
       "url": "https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007"
     },
     {
-      "id": "greenhouse:lucidmotors:5321869007",
+      "id": "greenhouse:lucidmotors:5321776007",
       "company": "Lucid Motors",
       "title": "Intern, Supply Chain - Summer 2027 ",
-      "location": "Phoenix, AZ",
-      "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007"
+      "location": "Newark, CA",
+      "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007"
     },
     {
       "id": "greenhouse:lucidmotors:5290899007",
@@ -1471,18 +1471,18 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003"
     },
     {
-      "id": "greenhouse:rocketlab:7990683003",
-      "company": "Rocket Lab",
-      "title": "Electrical Engineering Intern Summer 2027",
-      "location": "Long Beach, CA",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003"
-    },
-    {
       "id": "greenhouse:rocketlab:7990043003",
       "company": "Rocket Lab",
       "title": "Electrical Engineering Intern Summer 2027",
       "location": "Toronto, CAN",
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990043003"
+    },
+    {
+      "id": "greenhouse:rocketlab:7990683003",
+      "company": "Rocket Lab",
+      "title": "Electrical Engineering Intern Summer 2027",
+      "location": "Long Beach, CA",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003"
     },
     {
       "id": "greenhouse:rocketlab:8013534003",
@@ -1541,13 +1541,6 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989063003"
     },
     {
-      "id": "greenhouse:rocketlab:7984943003",
-      "company": "Rocket Lab",
-      "title": "Manufacturing Engineering Intern Spring 2027",
-      "location": "Long Beach, CA",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003"
-    },
-    {
       "id": "greenhouse:rocketlab:7987020003",
       "company": "Rocket Lab",
       "title": "Manufacturing Engineering Intern Spring 2027",
@@ -1555,11 +1548,18 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003"
     },
     {
-      "id": "greenhouse:rocketlab:7988835003",
+      "id": "greenhouse:rocketlab:7984943003",
+      "company": "Rocket Lab",
+      "title": "Manufacturing Engineering Intern Spring 2027",
+      "location": "Long Beach, CA",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003"
+    },
+    {
+      "id": "greenhouse:rocketlab:7984564003",
       "company": "Rocket Lab",
       "title": "Manufacturing Engineering Intern Summer 2027",
-      "location": "Middle River, MD",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003"
+      "location": "Long Beach, CA",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003"
     },
     {
       "id": "greenhouse:rocketlab:7996623003",
@@ -1569,11 +1569,11 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996623003"
     },
     {
-      "id": "greenhouse:rocketlab:7984564003",
+      "id": "greenhouse:rocketlab:7988835003",
       "company": "Rocket Lab",
       "title": "Manufacturing Engineering Intern Summer 2027",
-      "location": "Long Beach, CA",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003"
+      "location": "Middle River, MD",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003"
     },
     {
       "id": "greenhouse:rocketlab:7989904003",
@@ -1639,6 +1639,13 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003"
     },
     {
+      "id": "greenhouse:rocketlab:7990063003",
+      "company": "Rocket Lab",
+      "title": "Supply Chain Intern Summer 2027",
+      "location": "Middle River, MD",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003"
+    },
+    {
       "id": "greenhouse:rocketlab:7999237003",
       "company": "Rocket Lab",
       "title": "Supply Chain Intern Summer 2027",
@@ -1651,13 +1658,6 @@
       "title": "Supply Chain Intern Summer 2027",
       "location": "Long Beach, CA",
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003"
-    },
-    {
-      "id": "greenhouse:rocketlab:7990063003",
-      "company": "Rocket Lab",
-      "title": "Supply Chain Intern Summer 2027",
-      "location": "Middle River, MD",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003"
     },
     {
       "id": "greenhouse:rocketlab:7990138003",
