@@ -113,18 +113,18 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271811007?gh_jid=5271811007"
     },
     {
-      "id": "greenhouse:andurilindustries:5272501007",
-      "company": "Anduril",
-      "title": "2027 Early Career Electrical Engineer",
-      "location": "Dublin, Dublin, Ireland",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5272501007?gh_jid=5272501007"
-    },
-    {
       "id": "greenhouse:andurilindustries:5136925007",
       "company": "Anduril",
       "title": "2027 Early Career Electrical Engineer",
       "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136925007?gh_jid=5136925007"
+    },
+    {
+      "id": "greenhouse:andurilindustries:5272501007",
+      "company": "Anduril",
+      "title": "2027 Early Career Electrical Engineer",
+      "location": "Dublin, Dublin, Ireland",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5272501007?gh_jid=5272501007"
     },
     {
       "id": "greenhouse:andurilindustries:5246141007",
@@ -400,18 +400,18 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261735007?gh_jid=5261735007"
     },
     {
-      "id": "greenhouse:andurilindustries:5271285007",
-      "company": "Anduril",
-      "title": "2027 Product Sourcing Engineer Intern",
-      "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007"
-    },
-    {
       "id": "greenhouse:andurilindustries:5296461007",
       "company": "Anduril",
       "title": "2027 Product Sourcing Engineer Intern",
       "location": "Bellevue, Washington, United States; Costa Mesa, California, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007"
+    },
+    {
+      "id": "greenhouse:andurilindustries:5271285007",
+      "company": "Anduril",
+      "title": "2027 Product Sourcing Engineer Intern",
+      "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271285007?gh_jid=5271285007"
     },
     {
       "id": "greenhouse:andurilindustries:5286702007",
@@ -1471,18 +1471,18 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003"
     },
     {
-      "id": "greenhouse:rocketlab:7990683003",
-      "company": "Rocket Lab",
-      "title": "Electrical Engineering Intern Summer 2027",
-      "location": "Long Beach, CA",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003"
-    },
-    {
       "id": "greenhouse:rocketlab:7990043003",
       "company": "Rocket Lab",
       "title": "Electrical Engineering Intern Summer 2027",
       "location": "Toronto, CAN",
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990043003"
+    },
+    {
+      "id": "greenhouse:rocketlab:7990683003",
+      "company": "Rocket Lab",
+      "title": "Electrical Engineering Intern Summer 2027",
+      "location": "Long Beach, CA",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003"
     },
     {
       "id": "greenhouse:rocketlab:8013534003",
@@ -1541,18 +1541,18 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989063003"
     },
     {
-      "id": "greenhouse:rocketlab:7984943003",
-      "company": "Rocket Lab",
-      "title": "Manufacturing Engineering Intern Spring 2027",
-      "location": "Long Beach, CA",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003"
-    },
-    {
       "id": "greenhouse:rocketlab:7987020003",
       "company": "Rocket Lab",
       "title": "Manufacturing Engineering Intern Spring 2027",
       "location": "Middle River, MD",
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003"
+    },
+    {
+      "id": "greenhouse:rocketlab:7984943003",
+      "company": "Rocket Lab",
+      "title": "Manufacturing Engineering Intern Spring 2027",
+      "location": "Long Beach, CA",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003"
     },
     {
       "id": "greenhouse:rocketlab:7988835003",
@@ -1639,11 +1639,11 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003"
     },
     {
-      "id": "greenhouse:rocketlab:7999237003",
+      "id": "greenhouse:rocketlab:7990063003",
       "company": "Rocket Lab",
       "title": "Supply Chain Intern Summer 2027",
-      "location": "Silver Spring, MD",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003"
+      "location": "Middle River, MD",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003"
     },
     {
       "id": "greenhouse:rocketlab:7984568003",
@@ -1653,11 +1653,18 @@
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003"
     },
     {
-      "id": "greenhouse:rocketlab:7990063003",
+      "id": "greenhouse:rocketlab:7999237003",
       "company": "Rocket Lab",
       "title": "Supply Chain Intern Summer 2027",
-      "location": "Middle River, MD",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003"
+      "location": "Silver Spring, MD",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7999237003"
+    },
+    {
+      "id": "greenhouse:rocketlab:7990270003",
+      "company": "Rocket Lab",
+      "title": "Systems Engineering Intern Summer 2027",
+      "location": "Tucson, AZ",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003"
     },
     {
       "id": "greenhouse:rocketlab:7990138003",
@@ -1672,13 +1679,6 @@
       "title": "Systems Engineering Intern Summer 2027",
       "location": "Chantilly, VA",
       "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003"
-    },
-    {
-      "id": "greenhouse:rocketlab:7990270003",
-      "company": "Rocket Lab",
-      "title": "Systems Engineering Intern Summer 2027",
-      "location": "Tucson, AZ",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003"
     },
     {
       "id": "greenhouse:rocketlab:8019697003",
