@@ -764,18 +764,18 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8210138"
     },
     {
-      "id": "greenhouse:waymo:8304574",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-      "location": "San Francisco, CA, USA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574"
-    },
-    {
       "id": "greenhouse:waymo:8243556",
       "company": "Waymo",
       "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
       "location": "Mountain View, CA, USA",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556"
+    },
+    {
+      "id": "greenhouse:waymo:8304574",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+      "location": "San Francisco, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574"
     },
     {
       "id": "greenhouse:waymo:8464008",
@@ -1247,6 +1247,13 @@
       "url": "https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007"
     },
     {
+      "id": "greenhouse:lucidmotors:5320727007",
+      "company": "Lucid Motors",
+      "title": "Intern, Supply Chain - Summer 2027 ",
+      "location": "Southfield, MI",
+      "url": "https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007"
+    },
+    {
       "id": "greenhouse:lucidmotors:5321776007",
       "company": "Lucid Motors",
       "title": "Intern, Supply Chain - Summer 2027 ",
@@ -1259,13 +1266,6 @@
       "title": "Intern, Supply Chain - Summer 2027 ",
       "location": "Phoenix, AZ",
       "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007"
-    },
-    {
-      "id": "greenhouse:lucidmotors:5320727007",
-      "company": "Lucid Motors",
-      "title": "Intern, Supply Chain - Summer 2027 ",
-      "location": "Southfield, MI",
-      "url": "https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007"
     },
     {
       "id": "greenhouse:lucidmotors:5290899007",
